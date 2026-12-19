@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glance: ask about anything your class just covered</title>
+  <meta name="description" content="Glance is a Mac app that watches and listens to class with you, answers your questions from what was on screen and what was said, and writes your notes.">
+  <meta property="og:title" content="Glance: ask about anything your class just covered">
+  <meta property="og:description" content="A Mac app that watches and listens to class with you, then answers your questions and writes your notes.">
+  <meta property="og:image" content="https://askglance.app/img/icon.png">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>Glance</a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="#how">How it works</a>
+        <a href="#faq">Questions</a>
+        <a href="/privacy">Privacy</a>
+        <a class="btn btn-primary" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <span class="pill">For Mac · Free to try</span>
+        <h1>Ask about anything your class just covered.</h1>
+        <p class="lede">Glance floats over Zoom, YouTube or your slides. Press Record, and it keeps each slide and writes down what your teacher says. When you're lost, ask. It answers from what was on screen and what was said, and writes your notes.</p>
+        <div class="cta">
+          <a class="btn btn-primary btn-lg" href="#download">Download for Mac</a>
+          <a class="btn btn-quiet btn-lg" href="#how">How it works</a>
+        </div>
+        <p class="cta-note">Apple-chip and Intel Macs. In early testing.</p>
+      </div>
+      <figure style="margin:0">
+        <picture>
+          <source srcset="/img/bar-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="bar-shot" src="/img/bar-light.png" width="800" height="1800" alt="The Glance bar during a recording. The question 'Why does the graph flip here?' is answered with clickable times, 04:10 and 04:32, that open the slide from that moment.">
+        </picture>
+        <figcaption class="bar-caption">The Glance bar, with an example answer</figcaption>
+      </figure>
+    </div>
+
+    <section id="how" class="wrap" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">How it works</h2>
+        <p>Glance lives in your menu bar and opens over any app with <kbd>⌘⇧G</kbd>.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Press Record</h3><p>Before class, or right before a hard part. Glance keeps each new slide and turns what's said into text.</p></li>
+        <li><h3>Ask when you're stuck</h3><p>Type your question in your own words. The answer comes from that lesson, in a few seconds.</p></li>
+        <li><h3>Review later</h3><p>Notes, slides and every answer are saved on your Mac, ready for homework and tests.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap" aria-labelledby="styles-title">
+      <div class="section-head">
+        <h2 id="styles-title">Answers the way you need them</h2>
+        <p>Pick how Glance answers. "Guide me step by step" gives hints and a question back, so you still do the thinking.</p>
+      </div>
+      <div class="styles-demo">
+        <fieldset class="mode">
+          <legend class="skip">Answer style</legend>
+          <label><input type="radio" name="style" id="s-explain" checked><span>Explain it</span></label>
+          <label><input type="radio" name="style" id="s-guide"><span>Guide me step by step</span></label>
+          <label><input type="radio" name="style" id="s-answer"><span>Just the answer</span></label>
+        </fieldset>
+        <p class="demo-q">Why does the graph flip here?</p>
+        <p class="demo-a a-explain">At <span class="time-link">04:10</span> your teacher multiplied the whole function by −1. That turns every positive output negative and every negative output positive, so the curve is reflected across the x-axis.</p>
+        <p class="demo-a a-guide">Look at the slide at <span class="time-link">04:10</span>. The whole function gets multiplied by −1. Try it on one point: what happens to the peak at (2, 3)? Once you have that, what does it tell you about the rest of the curve?</p>
+        <p class="demo-a a-answer">It's reflected across the x-axis, because the function was multiplied by −1 at <span class="time-link">04:10</span>.</p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="what-title">
+      <div class="section-head">
+        <h2 id="what-title">Made for the moment you lose the thread</h2>
+        <p>The lesson keeps going. Glance keeps up, so you can catch up.</p>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Clickable times</h3><p>Times in an answer, like <span class="time-link">04:10</span>, open the slide from that moment.</p></div>
+        <div class="card"><h3>Notes written for you</h3><p>A summary, key terms, how the ideas connect and questions to check yourself.</p></div>
+        <div class="card"><h3>Works over any app</h3><p>Zoom, YouTube, Google Slides, a PDF. Record the whole screen or one window.</p></div>
+        <div class="card"><h3>Your class stays yours</h3><p>Everything is saved on your Mac. No ads, and nothing is sold. <a href="/privacy">Privacy policy</a></p></div>
+      </div>
+    </section>
+
+    <section id="download" class="wrap" aria-labelledby="download-title">
+      <div class="download">
+        <h2 id="download-title">Download Glance</h2>
+        <p>Free to try. Pick the version for your Mac.</p>
+        <div class="cta">
+          <a class="btn btn-primary btn-lg" href="https://github.com/LCantos19/glancewebsite/releases/latest/download/Glance-arm64.dmg">Download for Apple chip</a>
+          <a class="btn btn-lg" href="https://github.com/LCantos19/glancewebsite/releases/latest/download/Glance-x64.dmg">Download for Intel</a>
+        </div>
+        <p class="which">Not sure? Click the Apple menu › <strong>About This Mac</strong>. "Chip: Apple M1" (or M2, M3…) means Apple chip. "Processor: Intel" means Intel.</p>
+
+        <div class="notice">
+          <p><strong>Glance is in early testing.</strong> Signing in works for invited testers only for now. To try it, email <a href="mailto:hello@askglance.app">hello@askglance.app</a> with the Gmail address you'll sign in with.</p>
+        </div>
+
+        <div class="first-open">
+          <h3>Opening it the first time</h3>
+          <ol>
+            <li>Open the downloaded file and drag <strong>Glance</strong> into <strong>Applications</strong>.</li>
+            <li>Open Glance. macOS says it can't verify it, because Glance isn't signed by Apple yet. Click <strong>Done</strong>.</li>
+            <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong> next to Glance.</li>
+            <li>Glance appears in your menu bar. Click <strong>Sign in with Google</strong>, then <strong>Start recording</strong>, and allow screen and audio recording when macOS asks.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="narrow faq" aria-labelledby="faq-title">
+      <div class="section-head"><h2 id="faq-title">Questions</h2></div>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>Glance is free to try with 2 hours of listening a month. A Student plan with many more hours is coming for people who use it every day.</p>
+      </details>
+      <details>
+        <summary>Which computers does it work on?</summary>
+        <p>Macs with an Apple chip or Intel. Windows isn't supported yet.</p>
+      </details>
+      <details>
+        <summary>Is it allowed to record my class?</summary>
+        <p>That depends on your school. Check your school's rules and ask your teacher before you record.</p>
+      </details>
+      <details>
+        <summary>What AI does it use?</summary>
+        <p>Answers and notes come from Claude, made by Anthropic. Speech becomes text with Deepgram. Neither uses your class to train its AI.</p>
+      </details>
+      <details>
+        <summary>Where are my notes saved?</summary>
+        <p>On your Mac, in Documents › Glance Notes: slide pictures, the transcript, your notes and every question and answer.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>Glance · Made with help from Claude Code</span>
+      <nav aria-label="Footer">
+        <a href="/privacy">Privacy</a>
+        <a href="mailto:hello@askglance.app">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

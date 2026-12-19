@@ -1,0 +1,14 @@
+# askglance.app: static pages in public/, served by Cloudflare (Workers static assets).
+# Cloudflare deploys it on every push to main (Workers Builds, connected to this GitHub repo).
+# By hand: npx wrangler deploy
+name = "glance-website"
+compatibility_date = "2026-12-01"
+
+# Keep routes above [assets]: TOML puts any key written after a [table] header inside that table.
+routes = [
+  { pattern = "askglance.app", custom_domain = true },
+  { pattern = "www.askglance.app", custom_domain = true },
+]
+
+[assets]
+directory = "./public"
